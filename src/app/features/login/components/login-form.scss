@@ -1,0 +1,42 @@
+.login-card {
+  background: var(--white);
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+  .form-title {
+    margin-bottom: 2.5rem;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    app-primary-button {
+      margin-top: 12px;
+      width: 75%;
+      align-self: center;
+    }
+  }
+}
+
+.register {
+  margin-top: 1.25rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--text-secondary);
+
+  a {
+    color: var(--primary);
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;  // ← Agregar esta línea
+    
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

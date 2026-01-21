@@ -1,0 +1,21 @@
+:host {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.register-page {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--gray-bg);
+  padding: 2rem;
+}
+
+.register-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: auto;
+}

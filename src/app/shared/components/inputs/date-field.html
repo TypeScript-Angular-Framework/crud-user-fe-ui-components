@@ -1,0 +1,21 @@
+<div class="form-group">
+  @if (label) {
+    <label class="form-label">{{ label }}</label>
+  }
+  
+  <div class="input-wrapper">
+    <input
+      class="input has-icon"
+      type="date"
+      [placeholder]="placeholder"
+      [value]="value"
+      [disabled]="disabled"
+      (input)="onChange($any($event.target).value)"
+      (blur)="onTouched()"
+    />
+    
+    <span class="input-icon input-icon-static">
+      <img src="icons/ic_calendar.svg" alt="Calendario" />
+    </span>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  background-color: var(--gray-bg);
+  color: var(--text-primary);
+}
+
+input, button {
+  font-family: inherit;
+}
+
+.card {
+  background: var(--gray-surface);
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+}

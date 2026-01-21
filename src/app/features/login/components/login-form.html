@@ -1,0 +1,29 @@
+<div class="login-card">
+  <h2 class="form-title">Iniciar<br />Sesión</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <app-text-field
+      label="Correo electrónico"
+      placeholder="correo electrónico"
+      type="email"
+      formControlName="email"
+    />
+
+    <app-text-field
+      label="Contraseña"
+      type="password"
+      placeholder="contraseña"
+      formControlName="password"
+    />
+
+    <app-primary-button
+      text="Ingresar"
+      type="submit"
+    />
+  </form>
+
+  <p class="register">
+    ¿No está registrado?
+    <a (click)="goToRegister()">Crear cuenta</a>
+  </p>
+</div>

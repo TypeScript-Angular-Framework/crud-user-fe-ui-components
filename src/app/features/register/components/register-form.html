@@ -1,0 +1,64 @@
+<!-- app/features/register/components/register-form.html -->
+<div class="register-card">
+  <h2 class="form-title">Crear<br />Usuario</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <app-avatar-upload formControlName="avatar" />
+
+    <div class="form-row">
+      <app-text-field
+        label="Nombres"
+        placeholder="Nombres"
+        formControlName="firstName"
+      />
+
+      <app-text-field
+        label="Apellidos"
+        placeholder="Apellidos"
+        formControlName="lastName"
+      />
+    </div>
+
+    <!-- Campo de fecha ocupa solo la mitad -->
+    <div class="form-row-half">
+      <app-date-field
+        label="Fecha de nacimiento"
+        placeholder="yyyy/mm/dd"
+        formControlName="birthDate"
+      />
+      <!-- El segundo espacio queda vacío intencionalmente -->
+    </div>
+
+    <div class="form-row">
+      <app-text-field
+        label="Correo electrónico"
+        type="email"
+        placeholder="Correo electrónico"
+        formControlName="email"
+      />
+
+      <app-text-field
+        label="Nombre de usuario"
+        placeholder="Nombre de usuario"
+        formControlName="username"
+      />
+    </div>
+
+    <app-text-field
+      label="Contraseña"
+      type="password"
+      placeholder="Contraseña"
+      formControlName="password"
+    />
+
+    <app-primary-button
+      text="Registrarse"
+      type="submit"
+    />
+  </form>
+
+  <p class="login-link">
+    ¿Ya está registrado?
+    <a (click)="goToLogin()">Iniciar Sesión</a>
+  </p>
+</div>
